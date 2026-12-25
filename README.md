@@ -9,3 +9,5 @@ ok go check out the sound ids
 made for people who want to listen to music (indie game typa music or slop in general)
 
 oh and maybe jjs skill builders? idk
+
+hi makan and nonnon
